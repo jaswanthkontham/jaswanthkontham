@@ -1,16 +1,28 @@
 ## Hi there 👋
+# I’m Jaswanth Kumar Kontham  
 
-<!--
-**jaswanthkontham/jaswanthkontham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 **Aspiring Embedded Systems Engineer**  
+🔹 Currently training at **Emertxe, Bengaluru**  
+🔹 Passionate about building innovative solutions in **Embedded Systems, IoT, and Real-Time Applications**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Tools  
+- **Languages**: C, C++, Python  
+- **Embedded**: Microcontrollers (8051, ARM Cortex), RTOS, Embedded C  
+- **Systems**: Linux, Shell Scripting, Device Drivers  
+- **IoT**: Sensors, UART, SPI, I²C, MQTT  
+- **Others**: Data Structures, Debugging, Git/GitHub, Qt GUI  
+
+---
+
+## 🚀 Projects  
+🔹 [Monitoring the movements of wild Animals and Alert System](#) – IoT-based solution using ESP32 + sensors   
+🔹 [Linux Process Scheduler](#) – Custom scheduling algorithm in C  
+🔹 [More Projects Coming Soon…](#)  
+
+## 🤝 Connect with Me  
+- [LinkedIn](https://www.linkedin.com/in/jaswanth-kumar-kontham-2544a530a)  
+- [Email](jaswanthkonthamind@gmail.com)  
+
+💡 *Always curious, always learning. Building my journey in Embedded Systems step by step.*  
