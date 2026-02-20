@@ -9,16 +9,16 @@
 
 ## 🛠️ Skills & Tools  
 - **Languages**: C, C++, Python  
-- **Embedded**: Microcontrollers (8051, ARM Cortex), RTOS, Embedded C  
+- **Embedded**: Microcontrollers (8051, ARM Cortex), Embedded C  
 - **Systems**: Linux, Shell Scripting, Device Drivers  
-- **IoT**: Sensors, UART, SPI, I²C, MQTT  
-- **Others**: Data Structures, Debugging, Git/GitHub, Qt GUI  
+- **IoT**: Sensors, UART, SPI, I²C
+- **Others**: Data Structures, Debugging, Git/GitHub  
 
 ---
 
 ## 🚀 Projects  
 🔹 [Monitoring the movements of wild Animals and Alert System](#) – IoT-based solution using ESP32 + sensors   
-🔹 [Linux Process Scheduler](#) – Custom scheduling algorithm in C  
+🔹 AddressBook Management System- in C  
 🔹 [More Projects Coming Soon…](#)  
 
 ## 🤝 Connect with Me  
